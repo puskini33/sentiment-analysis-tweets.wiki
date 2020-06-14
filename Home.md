@@ -27,4 +27,5 @@ TO DO:
 TO DO:
 * come up with a pattern for data labeling
 * look into a corpora for lists of positive and negative words
-
+    > NLTK: http://www.nltk.org/_modules/nltk/corpus/reader/sentiwordnet.html
+    > MPQA Subjectivity Lexicon: http://sentiment.christopherpotts.net/lexicons.html#resources
