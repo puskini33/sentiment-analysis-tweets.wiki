@@ -21,6 +21,8 @@ TO DO:
 * ?? -> questionmark
 * ... -> elipsis
 
+2. Process hashtag
+
 
 ## Data Labeling:
 1.	What sentiment do I label? The general valence of the tweet or the valence of the opinion of the user?
