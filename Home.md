@@ -10,6 +10,7 @@ The Twython Streamer is running nicely.
 
 TO DO:
 * How should I organize the tweets from different companies? (Each company gets a file or should I put all in the same file and get for each company a specific number of tweets)
+* Get data only with hashtag, and emoticon?
 
 ## Data Preprocessing
 First version of the preprocessing script is uploaded and it makes use of the modules regex, spacy.
